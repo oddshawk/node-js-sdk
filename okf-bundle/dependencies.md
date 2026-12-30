@@ -40,6 +40,12 @@ timestamp: 2026-11-14T13:20:16Z
 | package | `eslint` major 11 and later | `node-js-sdk` | `10` | Dependabot ignores eslint majors. The tree resolves only with `legacy-peer-deps=true` in `.npmrc`, because declared peers are unsatisfied: `eslint-config-standard@^17.1.0` and `eslint-config-semistandard@^17.0.0` peer `eslint ^8`, both of them peer `eslint-plugin-n` below 17 against the installed `eslint-plugin-n@18.5.0`, `eslint-plugin-import@2.32.0` peers `eslint ^2`–`^9`, and both configs peer `eslint-plugin-promise ^6.0.0` against the installed `7.3.0` | those peers allow `eslint 11` and `eslint-plugin-n` runs at a version the two configs peer, and the ignore is lifted |
 | package | `mocha` major 13 and later | `node-js-sdk` | `12` | Dependabot ignores mocha majors | a deliberate major bump, with its tests |
 
+## Cross-repo consumers
+
+| kind | item | provider | consumers | version constraint |
+|---|---|---|---|---|
+| package | `@oddshawk/oddshawk-sdk` | `oddshawk-sdk` | `betfred-scraper`, `boylesports-scraper`, `goalbet-scraper`, `oddshawk-spreadex-scraper`, `williamhill-scraper`, each declaring it in `dependencies` | `^1.1.1` |
+
 ## Verify
 
 | kind | item | command | expected result |

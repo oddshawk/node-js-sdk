@@ -12,4 +12,4 @@ timestamp: 2026-11-13T12:46:00Z
 |---|---|---|
 | Application packages | 2026-12-29 | 2026-12-29 |
 | Language runtime | 2026-12-29 | |
-| CI toolchain | 2026-11-01 | |
+| CI toolchain | 2026-12-29 | |
